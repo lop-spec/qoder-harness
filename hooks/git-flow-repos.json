@@ -1,0 +1,36 @@
+{
+  "remoteKeywords": [
+    "aipass-dual-sync",
+    "qoder-session-effort",
+    "qoder-harness"
+  ],
+  "selfOwnedNames": [
+    "aipass-dual-sync",
+    "ops-release",
+    "qoder-session-effort",
+    "qoder-harness"
+  ],
+  "readonlyRepoPaths": [
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/ai-pass-inside",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/algorithm_skill",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/cdp-backend-go",
+    "C:/Users/lop/Documents/生产环境/Gitee仓库代码/cdp-backend-go",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/chat-robot-service",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/csr-backend",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/csr-config-skill",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/csr-cron",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/csr-webui",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/ec-platform",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/ec-tower-agent",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/fk-harness",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/fuker-ui",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/jev-rpa",
+    "C:/Users/lop/Documents/Agent/gitee/repos/chengduzhihuige/open-platform",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/qa_auto_learn_skill",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/skill-server",
+    "C:/Users/lop/Documents/Agent/scratchpad/gitee-review/wecom-agent"
+  ],
+  "localOnlyPaths": [
+    "C:/Users/lop/.qoder-cn/hooks"
+  ]
+}
