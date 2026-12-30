@@ -94,7 +94,7 @@ function main() {
     git(["commit", "-m", `chore(qoder): sync Qoder harness hooks and patches (${new Date().toISOString()})`], MIRROR);
     committed = true;
   }
-  git(["fetch", "origin", "main"], MIRROR, 45000);
+  run("git", ["fetch", "origin", "main"], MIRROR, 45000);
   const hasOriginMain = run("git", ["rev-parse", "--verify", "origin/main"], MIRROR).code === 0;
   if (hasOriginMain) {
     const base = run("git", ["merge-base", "HEAD", "origin/main"], MIRROR);
@@ -108,7 +108,7 @@ function main() {
   if (ahead > 0 || !hasOriginMain) {
     git(["push", "-u", "origin", "main"], MIRROR, 60000);
   }
-  git(["fetch", "origin", "main"], MIRROR, 45000);
+  run("git", ["fetch", "origin", "main"], MIRROR, 45000);
   const remoteHead = git(["rev-parse", "origin/main"], MIRROR);
   const localHead = git(["rev-parse", "HEAD"], MIRROR);
   if (localHead !== remoteHead) throw new Error(`Remote SHA mismatch after push: local=${localHead} remote=${remoteHead}`);
