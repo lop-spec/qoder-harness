@@ -70,7 +70,7 @@ process.stdin.on("end", () => {
     } catch {}
 
     const midNote = archivePath
-      ? `完整原文已归档至 ${archivePath}（原文 ${text.length} 字符，此处截去中间 ${text.length - HEAD - TAIL} 字符）；通常无需读取，仅当答案依赖被截去的中段数据时用 Read 按需读取该文件`
+      ? `完整原文已归档至 ${archivePath}（原文 ${text.length} 字符，此处截去中间 ${text.length - HEAD - TAIL} 字符）；通常无需查看，仅当答案依赖被截去的中段数据时才检索该文件：优先用 Grep 按关键词定位，或用 Read 带 offset/limit 只读所需中段，不要整篇 Read 归档文件，也不要重跑原命令`
       : `关键结果通常在首尾`;
     const out = text.slice(0, HEAD) + `\n\n...[hook 截断：${midNote}]...\n\n` + text.slice(-TAIL);
     process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: "PostToolUse", updatedToolOutput: out } }));
