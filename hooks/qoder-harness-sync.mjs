@@ -8,6 +8,7 @@ const PROXY = "http://127.0.0.1:10808";
 const SOURCES = [
   { sub: "hooks", dir: "C:/Users/lop/.qoder-cn/hooks" },
   { sub: "session-effort", dir: "C:/Users/lop/Documents/Agent/harness优化/qoder-session-effort" },
+  { sub: "tokenhub-usage", dir: "C:/Users/lop/Documents/Agent/harness优化/tokenhub-usage" },
 ];
 const SECRET_RE = /(sk-[A-Za-z0-9]{16,}|ghp_[A-Za-z0-9]{16,}|github_pat_[A-Za-z0-9_]{16,}|glpat-[A-Za-z0-9]{16,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)/;
 
@@ -49,6 +50,7 @@ const README_TEXT = `# Qoder Harness 配置与补丁同步仓
 ## 目录结构
 - \`hooks/\`：Qoder 原生钩子脚本源码，正本位于本机 \`~/.qoder-cn/hooks\`。
 - \`session-effort/\`：Qoder 每会话独立推理强度补丁工程，正本位于本机 \`harness优化/qoder-session-effort\`。
+- \`tokenhub-usage/\`：Qoder TokenHub 用量费用插件，正本位于本机 \`harness优化/tokenhub-usage\`。
 
 ## 安全约定
 - 只同步源仓中已被 git 跟踪（且未被 \`.gitignore\` 忽略）的文件。

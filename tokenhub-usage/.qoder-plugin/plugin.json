@@ -1,0 +1,16 @@
+{
+  "name": "tokenhub-usage",
+  "displayName": "TokenHub 用量",
+  "version": "0.1.1",
+  "description": "按本机会话实际用量估算 TokenHub 人民币费用与 Token 用量（按日、按周），毫秒级本地计算。",
+  "author": {
+    "name": "lop"
+  },
+  "keywords": [
+    "tokenhub",
+    "usage",
+    "billing",
+    "tokens"
+  ],
+  "mcpServers": "./.mcp.json"
+}
