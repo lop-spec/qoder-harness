@@ -89,10 +89,10 @@ function mirrorFiles() {
 function main() {
   ensureMirror();
   const count = mirrorFiles();
-  const dirty = git(["status", "--porcelain"], MIRROR);
+  git(["add", "-A"], MIRROR);
+  const staged = run("git", ["diff", "--cached", "--name-only"], MIRROR).out !== "";
   let committed = false;
-  if (dirty) {
-    git(["add", "-A"], MIRROR);
+  if (staged) {
     git(["commit", "-m", `chore(qoder): sync Qoder harness hooks and patches (${new Date().toISOString()})`], MIRROR);
     committed = true;
   }
